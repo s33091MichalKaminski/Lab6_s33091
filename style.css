@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td{
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background: #e0e0e0;
+}
+
+.student{
+    border: 1px solid #aaa;
+    background: white;
+    margin-bottom: 10px;
+}
+
+.header{
+    padding: 10px;
+    background: #e0e0e0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.header:hover{
+    background: #ccc;
+}
+
+.content{
+    display: none; 
+    padding: 10px 20px;
+}
+
+.student.open .content{
+    display: block;  
+}
+
+.avg{
+    margin-top: 10px;
+    font-weight: bold;
+}
